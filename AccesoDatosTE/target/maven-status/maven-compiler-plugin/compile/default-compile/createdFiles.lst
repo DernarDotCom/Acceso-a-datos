@@ -1,0 +1,5 @@
+com\mycompany\accesodatoste\GeneradorNuevoXml.class
+com\mycompany\accesodatoste\MySQLConexionDB.class
+com\mycompany\accesodatoste\ContratosDAO.class
+com\mycompany\accesodatoste\AccesoDatosTE.class
+com\mycompany\accesodatoste\TablaContratos.class
